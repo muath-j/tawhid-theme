@@ -1,0 +1,14 @@
+{
+  "name": "tawhid",
+  "owner": {
+    "name": "tawhid-theme"
+  },
+  "description": "ثيم التوحيد لتطبيق Claude. The Tawhid theme for Claude, in Arabic.",
+  "plugins": [
+    {
+      "name": "tawhid-khafif",
+      "source": "./tawhid-khafif",
+      "description": "آية من آيات التوحيد خلف المحادثة في موسم الكريسماس فقط، ومعها ثلاث حركات هادئة تختار منها."
+    }
+  ]
+}
